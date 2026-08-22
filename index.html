@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            font-family: Arial;
+            display: flex;
+            gap: 40px;
+            padding: 20px;
+        }
+        .products,.cart{
+            width: 50%;
+        }
+        .product,.cart-item{
+            border: 1px solid #ccc;
+            padding: 10px;
+            margin-bottom: 10px;
+        }
+        button{
+            padding: 5px 10px;
+            margin-top: 5px;
+            cursor: pointer;
+        }
+        .total{
+            font-weight: bold;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="products">
+        <h2>products</h2>
+        <div id="productList"></div>
+    </div>
+    <div class="cart">
+        <h2>Cart</h2>
+        <div id="cartList"></div>
+        <div class="total">Total: ₹ <span id="totalPrice">0</span></div>
+    </div>
+    <script src="M-com.js"></script>
+</body>
+</html>
